@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/syedshuaib18/leetcode-dsa/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/syedshuaib18/leetcode-dsa/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/syedshuaib18/leetcode-dsa/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3360-stone-removal-game](https://github.com/syedshuaib18/leetcode-dsa/tree/master/3360-stone-removal-game) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/syedshuaib18/leetcode-dsa/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/syedshuaib18/leetcode-dsa/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3870-count-commas-in-range](https://github.com/syedshuaib18/leetcode-dsa/tree/master/3870-count-commas-in-range) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | ------- |
 | [0258-add-digits](https://github.com/syedshuaib18/leetcode-dsa/tree/master/0258-add-digits) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/syedshuaib18/leetcode-dsa/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3360-stone-removal-game](https://github.com/syedshuaib18/leetcode-dsa/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/syedshuaib18/leetcode-dsa/tree/master/3498-reverse-degree-of-a-string) |
 ## Nim Game
 |  |
